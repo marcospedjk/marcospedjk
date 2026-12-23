@@ -1,4 +1,4 @@
-# Marcoz 👋
+# Marcos 👋
 
 Student from Brazil, **looking for an opportunity in software development**. Also interested in Embedded Systems, IoT and Edge AI.
 
@@ -16,11 +16,10 @@ Student from Brazil, **looking for an opportunity in software development**. Als
 ![Dialogflow](https://img.shields.io/badge/Dialogflow-FF9800?style=for-the-badge&logo=dialogflow&logoColor=white)
 
 ## 🤝 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN/)
-[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:SEU_EMAIL@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-p-5b7aa62bb/)
+[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:marcosluizsilvapedroza@gmail.com)
 
-<!-- GitHub Stats: troque SEU-APP e SEU_USUARIO e depois apague esta linha e a linha com a seta de fechamento
-## 📊 GitHub Stats
+<!--
 ![GitHub stats](https://SEU-APP.vercel.app/api?username=SEU_USUARIO&theme=rose&show_icons=true)
 ![Top languages](https://SEU-APP.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=rose&layout=compact)
 -->

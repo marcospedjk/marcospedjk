@@ -19,7 +19,6 @@ Student from Brazil, **looking for an opportunity in software development**. Als
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-p-5b7aa62bb/)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:marcosluizsilvapedroza@gmail.com)
 
-<!--
-![GitHub stats](https://SEU-APP.vercel.app/api?username=SEU_USUARIO&theme=rose&show_icons=true)
-![Top languages](https://SEU-APP.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=rose&layout=compact)
--->
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats-iota-ten-63.vercel.app/api?username=marcospedjk&theme=rose&show_icons=true)
+![Top languages](https://github-readme-stats-iota-ten-63.vercel.app/api/top-langs/?username=marcospedjk&theme=rose&layout=compact)
